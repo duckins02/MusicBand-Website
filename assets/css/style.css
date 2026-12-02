@@ -5,6 +5,10 @@
     box-sizing: border-box;
 }
 
+h1, h2, h3, h4{
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
 html{
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -12,11 +16,12 @@ html{
 /* SECTION: Header styles */
 #header{
     height: 46.5px;
-    background: #000000;
+    background-color: #000;
     position: fixed;
     top: 0;
     left: 0;
     right: 0;
+    z-index: 1;
 }
 
 #nav{
@@ -57,7 +62,7 @@ html{
     display: none;
     list-style: none;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
-    top: 99%;
+    top: 100%;
 }
 
 #nav .subnav li a{
@@ -67,7 +72,6 @@ html{
     text-decoration: none;
     line-height: 46.5px;
     padding: 8px 16px;
-    line-height: 22.5px;
 }
 
 #nav .subnav li:hover a{
@@ -94,7 +98,57 @@ html{
 
 /* SECTION: Slider styles */
 .slider{
-    width: 100%;
-    height: 10000px;
-    background-color: #333;
+    margin: 46.5px 20% 0;
+    padding-top: 40%;
+    background: url('../img/slider/slider_1.jpeg') top center / cover no-repeat;
+    position: relative;
+}
+
+.slider .slider-title,
+.slider .slider-description{
+    position: absolute;
+    color: #fff;
+    text-align: center;
+    left: 0;
+    right: 0;
+    -webkit-text-stroke: 0.6px #000;
+    bottom: 10%;
+}
+
+.slider-title{
+    font-size: 36px;
+    font-weight: bold;
+    margin: 30px 0;
+}
+
+.slider-description{
+    font-size: 24px;
+    font-family: Lato, sans-serif;
+}
+
+/* SECTION: Content */
+.band-info{
+    width: 800px;
+    margin: 0 auto;
+    padding: 64px 16px;
+}
+
+.content .info-header{
+    text-align: center;
+    font-weight: 400;
+    letter-spacing: 4px;
+    
+}
+
+.content .info-sub-header{
+    text-align: center;
+    margin: 15px 0px;
+    font-style: italic;
+    opacity: 0.6;
+}
+
+.content .info-description{
+    text-align: justify;
+    margin: 15px 0px;
+    line-height: 1.6;
 }
